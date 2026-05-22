@@ -1,0 +1,35 @@
+{
+  "buttons": [
+    {
+      "label": "YES",
+      "type": "keystroke",
+      "value": "y"
+    },
+    {
+      "label": "NO",
+      "type": "keystroke",
+      "value": "n"
+    },
+    {
+      "label": "ENTER",
+      "type": "key_code",
+      "value": 36
+    },
+    {
+      "label": "ESC",
+      "type": "key_code",
+      "value": 53
+    },
+    {
+      "label": "SAVE",
+      "type": "keystroke",
+      "value": "s",
+      "modifiers": ["command"]
+    },
+    {
+      "label": "NEXT",
+      "type": "key_code",
+      "value": 48
+    }
+  ]
+}
